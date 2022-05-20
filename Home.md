@@ -1,1 +1,1 @@
-Welcome to the -CRUD-b-sico-con-react wiki!
+Ingreso al modulo por modalidad ARTICULO
